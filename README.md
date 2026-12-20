@@ -1,5 +1,9 @@
 # Overnight Oats Formula
 
+[![make.fun · u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d](https://make.fun/badge/u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d.svg)](https://make.fun/bounty/u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d/janiyabautista613/overnight-oats-formula-dec20/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d/janiyabautista613/overnight-oats-formula-dec20/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d)
+
 [![License](https://badgen.net/github/license/janiyabautista613/overnight-oats-formula-dec20)](LICENSE)
 [![Last commit](https://badgen.net/github/last-commit/janiyabautista613/overnight-oats-formula-dec20)](https://github.com/janiyabautista613/overnight-oats-formula-dec20/commits)
 [![Stars](https://badgen.net/github/stars/janiyabautista613/overnight-oats-formula-dec20)](https://github.com/janiyabautista613/overnight-oats-formula-dec20/stargazers)
